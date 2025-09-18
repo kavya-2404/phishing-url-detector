@@ -1,0 +1,8 @@
+url,label
+http://secure-login.example.com/login,1
+https://www.google.com,0
+http://paypal.verify-login.example.org,1
+https://github.com,0
+http://192.168.0.1/account,1
+http://example.com,0
+http://bank.verify.example.com,1
